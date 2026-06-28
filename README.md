@@ -1,6 +1,6 @@
 # Production-Grade Cloud-Native RAG Semantic Search Engine
 
-A fully modular, production-ready Retrieval-Augmented Generation (RAG) platform. Built with Python 3.12, FastAPI, and Clean Architecture principles, this engine serves as a cloud-native semantic search service capable of indexing thousands of documents and returning lightning-fast, hallucination-free answers.
+A fully modular, production-ready Retrieval-Augmented Generation (RAG) platform. Built with Python 3.12, FastAPI, and Clean Architecture principles, this engine serves as a cloud-native semantic search service capable of indexing thousands of documents and returning lightning-fast, grounded, context-aware answers.
 
 ## 🌟 Features
 
@@ -75,8 +75,8 @@ graph TD
 
 ### 1. Clone & Initialize
 ```bash
-git clone https://github.com/yourusername/rag-search-engine.git
-cd rag-search-engine
+git clone [https://github.com/anshika-bisht/Cloud-Native-RAG-Semantic-Search-Engine.git](https://github.com/anshika-bisht/Cloud-Native-RAG-Semantic-Search-Engine.git)
+cd Cloud-Native-RAG-Semantic-Search-Engine
 make init
 ```
 
